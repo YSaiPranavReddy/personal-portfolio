@@ -175,6 +175,27 @@ export const projects = [
     category: "research",
   },
   {
+    title: "QueueDesk - Realtime Customer Support Platform",
+    useCase:
+      "Customer support at real time managing traffic using queue",
+    description:
+      "QueueDesk is a B2B real-time customer support and ticketing platform designed to handle complex ticket lifecycles, automated SLA tracking, and instant live chat. Built for scale, the platform connects customers with support agents seamlessly through a highly responsive, distributed architecture.",
+    details: [
+      "Horizontally Scalable Architecture: Architected a fully stateless backend by externalizing all session data, job queues, and WebSocket pub/sub states to Redis and PostgreSQL, allowing the Node.js servers to scale horizontally across multiple instances behind a load balancer without session affinity.",
+      "Real-Time Concurrency : Engineered a high-throughput communication layer utilizing WebSockets (Socket.io) and Redis Adapters to deliver sub-second bi-directional chat, live agent presence, and cross-server state synchronization for distributed clients.",
+      "Distributed Asynchronous Processing: Decoupled heavy workloads from the main API event loop by building a fault-tolerant, worker-based processing pipeline using BullMQ and Redis, ensuring zero-blocking throughput for automated SLA breach detection and bulk email dispatch.",
+      "Optimized Relational Data Modeling: Designed a highly normalized PostgreSQL database schema (hosted on Neon) with strict referential integrity to efficiently query complex ticket lifecycles, concurrent agent workload distribution, and chronological chat histories.",
+      "Zero-Trust Security & Identity: Implemented a secure authentication architecture using stateless JSON Web Tokens (JWT) with strict Role-Based Access Control (RBAC), preventing privilege escalation across Admin, Agent, and Customer domains.",
+      "Ephemeral State Management: Leveraged Redis for distributed, high-speed caching of ephemeral data such as live typing indicators and short-lived cryptographic verification tokens—drastically reducing database read/write bottlenecks.",
+    ],
+    tags: ["Node.js", "Express.js", "PostgreSQL", "WebSockets", "Redis", "REST APIs", "React"],
+    github: "https://github.com/YSaiPranavReddy/QueueDesk",
+    demo: "https://queue-desk.vercel.app/",
+    image: "/queuedesk.png",
+    featured: true,
+    category: "fullstack",
+  },
+  {
   title: "HireGraph - Multi-Agent AI Hiring Assistant",
   useCase:
     "Automates end-to-end hiring pipeline — resume screening, candidate ranking, bias detection, and personalized outreach — in under 2 minutes.",
